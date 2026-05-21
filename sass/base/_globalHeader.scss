@@ -1,0 +1,66 @@
+.headerLinks {
+  height: 6rem;
+}
+
+
+.headerTexts {
+  font-size: 1.15rem;
+  color: rgb(71, 71, 71);
+}
+
+//left-----------------------------------------------------
+
+.leftSideLinksContainer {
+  display: inline-flex;
+  align-items: center;
+}
+
+.headerItem {
+  display: inline;
+  padding: 1rem;
+  margin-left: 1.5rem;
+  text-decoration: underline solid transparent;
+  text-underline-offset: 4px;
+  transition: text-decoration 0.3s ease;
+}
+
+.headerItem:hover,
+.selectDealerText:hover {
+  color: rgb(31, 31, 31);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+//right---------------------------------------
+
+.rightSideLinksContainer {
+  display: inline-flex;
+  align-items: center;
+  margin-left: auto;
+}
+
+.selectDealerButton {
+  border-radius: 50%;
+  width: 0.8rem;
+  height: 0.8rem;
+  pointer-events: none;
+  border: none;
+  background-color: rgb(207, 207, 207);
+  margin-right: 0.5rem;
+}
+
+.selectDealerText {
+  margin-right: 0.5rem;
+  text-decoration: underline solid transparent;
+  text-underline-offset: 4px;
+  transition: text-decoration 0.3s ease;
+}
+
+.headerIcon {
+  position: relative;
+  margin-left: 0.5rem;
+}
+
+.headerIcon:hover {
+  color: rgb(179, 179, 179);
+}

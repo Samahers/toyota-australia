@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 
+    fonts here
+    /> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>My Website</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="" type="image/x-icon" />
+  </head>
+
+  <body>
+    <div class="headerLinks globalbase">
+      <div class="flex globalwrapper">
+        <div class="leftSideLinksContainer">
+          <!-- toyota logo -->
+          <svg
+            class="toyotaLogo"
+            width="48"
+            height="38"
+            viewBox="0 0 55 45"
+            fill="none"
+          >
+            <title id="svg-title">toyota-vertical</title>
+            <path
+              d="M32.4546 42.8637C33.916 42.8373 35.1308 41.464 35.1484 39.7914C35.1308 38.0836 33.9248 36.7103 32.4546 36.7191C30.9317 36.7103 29.7168 38.0836 29.7697 39.7914C29.7168 41.4728 30.9317 42.8373 32.4546 42.8637ZM27.5865 39.7914C27.5776 37.0976 29.752 34.932 32.4546 34.9232C35.0956 34.932 37.27 37.0976 37.3228 39.7914C37.27 42.45 35.0956 44.6244 32.4546 44.6596C29.752 44.6244 27.5776 42.45 27.5865 39.7914Z"
+              fill="currentColor"
+            ></path>
+            <path
+              d="M42.8337 36.9744V44.4043H40.7826V36.9744H37.8335V35.3106H45.6508V36.9744H42.8337Z"
+              fill="currentColor"
+            ></path>
+            <path
+              d="M50.0082 40.8126H51.2847L50.0082 37.485L48.723 40.8126H50.0082ZM48.0803 42.3532L47.3145 44.4043H44.8848L48.723 35.3106H51.2847L54.9997 44.4043H52.57L51.8041 42.3532H48.0803Z"
+              fill="currentColor"
+            ></path>
+            <path
+              d="M5.17336 36.9744V44.4043H3.12221V36.9744H0.305176V35.3106H7.99039V36.9744H5.17336Z"
+              fill="currentColor"
+            ></path>
+            <path
+              d="M13.3692 42.8637C14.8481 42.8373 16.0629 41.464 16.0629 39.7914C16.0629 38.0836 14.8481 36.7103 13.3692 36.7191C11.855 36.7103 10.649 38.0836 10.6842 39.7914C10.649 41.4728 11.855 42.8373 13.3692 42.8637ZM8.50098 39.7914C8.50098 37.0976 10.6754 34.932 13.3692 34.9232C16.0277 34.932 18.2021 37.0976 18.2373 39.7914C18.2021 42.45 16.0277 44.6244 13.3692 44.6596C10.6754 44.6244 8.50978 42.45 8.50098 39.7914Z"
+              fill="currentColor"
+            ></path>
+            <path
+              d="M22.8502 44.4043H23.8714V40.9447L27.4631 35.3106H25.1566L22.8502 39.1488L20.6758 35.3106H18.2373L21.829 40.9447V44.4043H22.8502Z"
+              fill="currentColor"
+            ></path>
+            <path
+              d="M29.7168 29.5797C31.856 27.5814 33.6166 22.7748 33.6166 16.7886C33.6166 16.4629 33.6166 16.1548 33.6166 15.8379C41.61 14.6582 44.8936 11.1898 45.4394 8.73366C47.2352 10.7056 48.23 13.1441 48.0275 16.1284C47.5433 23.1974 39.8757 28.9371 29.7168 29.5797ZM27.6569 24.9052H27.6481C25.8258 24.9052 24.1268 20.8909 23.9947 16.0932C23.9947 16.0932 24.5141 16.146 25.2007 16.1812C25.9314 16.2164 26.8646 16.2428 27.5512 16.2428H27.7449C28.4315 16.2428 29.3647 16.2164 30.0953 16.1812C30.782 16.146 31.3014 16.0932 31.3014 16.0932C31.1781 20.8909 29.4791 24.9052 27.6569 24.9052ZM7.28618 16.1284C7.0837 13.1353 8.07847 10.7056 9.87433 8.73366C10.4201 11.1986 13.7037 14.667 21.6971 15.8379C21.6883 16.1548 21.6971 16.4629 21.6971 16.7886C21.6971 22.7748 23.4577 27.5902 25.5969 29.5797C15.4292 28.9371 7.76155 23.1974 7.28618 16.1284ZM30.9669 12.3078C29.9193 12.3958 28.7925 12.4486 27.6569 12.4486C26.5212 12.4486 25.3944 12.3958 24.3468 12.3078C24.919 8.92733 26.2043 6.56807 27.6569 6.56807H27.6657C29.1006 6.55926 30.3947 8.92733 30.9669 12.3078ZM27.6481 2.65063H27.6569C35.2716 2.65063 41.2754 4.94827 41.2754 7.56283C41.2754 9.55236 37.9918 11.2602 33.2293 12.0261C32.3842 6.89379 30.2098 3.24045 27.6481 3.22284C25.0951 3.24045 22.9119 6.89379 22.0668 12.0261C17.3043 11.269 14.0206 9.56116 14.0206 7.56283C14.0295 4.94827 20.0333 2.65063 27.6481 2.65063ZM27.6569 0.643494C14.54 0.713919 3.8089 7.38677 3.88813 16.1636C3.96736 24.9228 14.6721 31.402 27.6481 31.402H27.6569C40.6328 31.402 51.3375 24.9228 51.4168 16.1636C51.5048 7.38677 40.7649 0.713919 27.6569 0.643494Z"
+              fill="currentColor"
+            ></path>
+          </svg>
+          <ul class="linksContainer">
+            <!-- links to other pages -->
+            <li class="headerItem headerTexts">Models</li>
+            <li class="headerItem headerTexts">Shop</li>
+            <li class="headerItem headerTexts">Services</li>
+            <li class="headerItem headerTexts">Owners</li>
+            <li class="headerItem headerTexts">Explore</li>
+            <li class="headerItem headerTexts">Support</li>
+          </ul>
+        </div>
+
+        <div class="rightSideLinksContainer">
+          <button class="selectDealerButton"></button>
+          <div class="selectDealerText headerTexts">Select a Dealer</div>
+
+          <!-- account icon -->
+          <svg
+            class="headerIcon"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-labelledby="svg-title"
+            role="img"
+          >
+            <title id="svg-title">profile</title>
+            <g clip-path="url(#clip0_46828_4038)">
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M1.81976 11.9995C1.81976 6.39567 6.3959 1.81953 11.9998 1.81953C17.6036 1.81953 22.1798 6.39567 22.1798 11.9995C22.1798 14.725 21.0973 17.2073 19.3407 19.0384V18.9595C19.3407 17.0339 18.572 15.0941 17.137 13.7896C16.2409 12.9749 15.1753 12.3077 13.9748 11.9371C15.2409 11.2055 16.1 9.83565 16.1 8.27977C16.1 5.96362 14.1961 4.05977 11.88 4.05977C9.56385 4.05977 7.66 5.96362 7.66 8.27977C7.66 9.84879 8.53369 11.2286 9.81739 11.9555C8.61608 12.3293 7.54334 12.9895 6.72691 13.806C5.45616 15.0767 4.55406 16.8621 4.54062 18.9131C2.85375 17.0948 1.81976 14.6633 1.81976 11.9995ZM5.54046 19.856C7.30034 21.3064 9.55201 22.1795 11.9998 22.1795C14.393 22.1795 16.5988 21.3449 18.3407 19.9521V18.9595C18.3407 17.2852 17.6694 15.625 16.4644 14.5295C15.2268 13.4045 13.6829 12.637 11.9405 12.6198C10.1842 12.6371 8.53406 13.413 7.43402 14.5131C6.31436 15.6327 5.54046 17.19 5.54046 18.9595V19.856ZM11.9998 0.819531C5.84362 0.819531 0.819762 5.84339 0.819762 11.9995C0.819762 18.1557 5.84362 23.1795 11.9998 23.1795C18.1559 23.1795 23.1798 18.1557 23.1798 11.9995C23.1798 5.84339 18.1559 0.819531 11.9998 0.819531ZM11.88 5.05977C10.1161 5.05977 8.66 6.51591 8.66 8.27977C8.66 10.0436 10.1161 11.4998 11.88 11.4998C13.6439 11.4998 15.1 10.0436 15.1 8.27977C15.1 6.51591 13.6439 5.05977 11.88 5.05977Z"
+                fill="currentColor"
+              ></path>
+            </g>
+            <defs>
+              <clipPath id="clip0_46828_4038">
+                <rect width="24" height="24" fill="white"></rect>
+              </clipPath>
+            </defs>
+          </svg>
+
+          <!-- search icon -->
+          <svg
+            class="headerIcon"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-labelledby="svg-title"
+            role="img"
+          >
+            <title id="svg-title">search</title>
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M17.5131 9.75656C17.5131 14.0404 14.0404 17.5131 9.75656 17.5131C5.47273 17.5131 2 14.0404 2 9.75656C2 5.47273 5.47273 2 9.75656 2C14.0404 2 17.5131 5.47273 17.5131 9.75656ZM15.5848 16.2919C14.0367 17.6734 11.9947 18.5131 9.75656 18.5131C4.92045 18.5131 1 14.5927 1 9.75656C1 4.92045 4.92045 1 9.75656 1C14.5927 1 18.5131 4.92045 18.5131 9.75656C18.5131 11.9947 17.6734 14.0367 16.2919 15.5848L23.0013 22.294L22.2942 23.0011L15.5848 16.2919Z"
+              fill="currentColor"
+            ></path>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="startParallax">
+      <div class="welcomeText">Welcome to Toyota</div>
+      <div class="welcomeSubText">Your journey starts here, let’s go.</div>
+    </div>
+
+    <div
+      class="bz4xPic"
+      style="background-image: url(img/bz4x-desktop-16-9-v2.webp)"
+    >
+      <div class="textOnPicWrapper">
+        <div class="onPicText OPTtitle">Toyota bZ4X</div>
+        <div class="onPicText">
+          All-Electric performance to electrify your every day.
+        </div>
+
+        <a href="" class="onPicText button button--white">
+          <dev class="warp">
+            <div class="textbutton">Tell me more</div>
+
+            <span class="arrowButton">
+              <img src="./img/Arrow 1.svg" class="" alt="" />
+            </span>
+          </dev>
+        </a>
+      </div>
+
+      <div class="mouse">
+        <div class="mouse-icon">
+          <span class="mouse-wheel"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="endParallax"></div>
+
+    <div class="alignCenter globalbase">
+      <div class="globalwrapper">
+        <div class="browsingTextWrapper">
+          <div class="alignTextCenter mainTitle">Find your ideal Toyota</div>
+          <div class="alignTextCenter subText smallMarginTop">
+            Browse our vehicles.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="">
+      <div class="globalbase">
+        <div class="globalwrapper">
+          <div class="tabs">
+            <div class="tab thickText active" id="tab-new">New</div>
+            <div class="tab thickText" id="tab-preowned">Pre-owned</div>
+          </div>
+
+          <hr />
+
+          <div id="content-new" class="content active">
+            <div class="card">
+              <div class="imgwrapper">
+                <img
+                  class="brwsImg"
+                  src="./img/primarycard_01_mobile.png"
+                  alt=""
+                />
+              </div>
+
+              <div class="brwstitle subTitle">Hatch and sedans</div>
+              <hr />
+              <div class="subText smallMarginTop">
+                City cars with everything you need for urban living.
+              </div>
+              <a class="moreinfolink smallMarginTop" href="">
+                <div class="moreinfoText">See them all</div>
+                <span class="infoarrow">
+                  <img src="./img/Arrow 1.svg" class="" alt="" />
+                </span>
+              </a>
+            </div>
+
+            <div class="card">
+              <div class="imgwrapper">
+                <img
+                  class="brwsImg"
+                  src="./img/primarycard_02_mobile_v2.png"
+                  alt=""
+                />
+              </div>
+              <div class="brwstitle subTitle">SUVs and 4WDs</div>
+              <hr />
+              <div class="subText smallMarginTop">
+                Smart companions designed to thrive in Australian terrain.
+              </div>
+              <a class="moreinfolink smallMarginTop" href="">
+                <div class="moreinfoText">See them all</div>
+                <span class="infoarrow">
+                  <img src="./img/Arrow 1.svg" class="" alt="" />
+                </span>
+              </a>
+            </div>
+
+            <div class="card">
+              <div class="imgwrapper">
+                <img
+                  class="brwsImg"
+                  src="./img/primarycard_03_desktop_v2.png"
+                  alt=""
+                />
+              </div>
+              <div class="brwstitle subTitle">Utes and vans</div>
+              <hr />
+              <div class="subText smallMarginTop">
+                Tough and intelligent vehicles built for hard work.
+              </div>
+              <a class="moreinfolink smallMarginTop" href="">
+                <div class="moreinfoText">See them all</div>
+                <span class="infoarrow">
+                  <img src="./img/Arrow 1.svg" class="" alt="" />
+                </span>
+              </a>
+            </div>
+
+            <div class="card">
+              <div class="imgwrapper">
+                <img
+                  class="brwsImg"
+                  src="./img/primarycard_04_mobile,png.webp"
+                  alt=""
+                />
+              </div>
+              <div class="brwstitle subTitle">GR and performance</div>
+              <hr />
+              <div class="subText smallMarginTop">
+                Dynamic sports cars engineered for precision.
+              </div>
+              <a class="moreinfolink smallMarginTop" href="">
+                <div class="moreinfoText">See them all</div>
+                <span class="infoarrow">
+                  <img src="./img/Arrow 1.svg" class="" alt="" />
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div id="content-preowned" class="content">
+            <div class="card">
+              <div class="imgwrapper">
+                <img
+                  class="brwsImg"
+                  src="./img/primarycard_01_desktop.png"
+                  alt=""
+                />
+              </div>
+
+              <div class="brwstitle subTitle">Toyota Used Vehicles range</div>
+              <hr />
+              <div class="subText smallMarginTop">
+                Explore and compare a range of used vehicles near you.
+              </div>
+              <a class="moreinfolink smallMarginTop" href="">
+                <div class="moreinfoText">Find one near me</div>
+                <span class="infoarrow">
+                  <img src="./img/Arrow 1.svg" class="" alt="" />
+                </span>
+              </a>
+            </div>
+
+            <div class="card">
+              <div class="imgwrapper">
+                <img
+                  class="brwsImg"
+                  src="./img/primarycard_02_desktop.png"
+                  alt=""
+                />
+              </div>
+              <div class="brwstitle subTitle">Toyota Certified Pre-Owned</div>
+              <hr />
+              <div class="subText smallMarginTop">
+                Find out why our certified used vehicles provide peace of mind.
+              </div>
+              <a class="moreinfolink smallMarginTop" href="">
+                <div class="moreinfoText">Tell me more</div>
+                <span class="infoarrow">
+                  <img src="./img/Arrow 1.svg" class="" alt="" />
+                </span>
+              </a>
+            </div>
+
+            <div class="card">
+              <div class="imgwrapper">
+                <img
+                  class="brwsImg"
+                  src="./img/primarycard_03_desktop.png"
+                  alt=""
+                />
+              </div>
+              <div class="brwstitle subTitle">
+                Buyers guide to used vehicles
+              </div>
+              <hr />
+              <div class="subText">
+                Get informed with handy advice when purchasing a used vehicle.
+              </div>
+              <a class="moreinfolink smallMarginTop" href="">
+                <div class="moreinfoText">Tell me more</div>
+                <span class="infoarrow">
+                  <img src="./img/Arrow 1.svg" class="" alt="" />
+                </span>
+              </a>
+            </div>
+
+            <div class="card">
+              <div class="imgwrapper">
+                <img
+                  class="brwsImg"
+                  src="./img/primarycard_04_desktop.png"
+                  alt=""
+                />
+              </div>
+              <div class="brwstitle subTitle">KINTO flexible car rental</div>
+              <hr />
+              <div class="subText">
+                Explore a range of Toyota vehicles to rent short or long term.
+              </div>
+              <a class="moreinfolink smallMarginTop" href="">
+                <div class="moreinfoText">Tell me more</div>
+                <span class="infoarrow">
+                  <img src="./img/Arrow 1.svg" class="" alt="" />
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- featured content section -->
+    <div class="globalbase globalSectioner">
+      <div class="globalbase">
+        <div class="globalwrapper flex">
+          <div class="featureCard featureCardMargin">
+            <div class="featureImgContainer">
+              <img class="featureImg" src="./img/01_desktop.png" alt="" />
+            </div>
+
+            <div class="thickText cardFeatureMargin">
+              Personalise your vehicle
+            </div>
+
+            <div class="subTitle cardFeatureMargin">
+              Toyota Genuine Accessories
+            </div>
+
+            <div class="subText cardFeatureMargin">
+              Make it yours with accessories designed to integrate seamlessly.
+            </div>
+
+            <a
+              href=""
+              class="button button--feature button--black cardFeatureMargin"
+            >
+              <div class="warp">
+                <div class="textbutton textbutton--feature">
+                  Explore accessories
+                </div>
+
+                <span class="arrowButton arrowButton--feature">
+                  <img src="./img/Arrow 1.svg" class="" alt="" />
+                </span>
+              </div>
+            </a>
+          </div>
+          <div class="featureCard">
+            <div class="featureImgContainer">
+              <img class="featureImg" src="./img/02_desktop.png" alt="" />
+            </div>
+
+            <div class="thickText cardFeatureMargin">Start your journey</div>
+
+            <div class="subTitle cardFeatureMargin">Toyota Finance</div>
+
+            <div class="subText cardFeatureMargin">
+              Discover flexible options and calculate your personalised
+              repayment.
+            </div>
+
+            <a
+              href=""
+              class="button button--feature button--black cardFeatureMargin"
+            >
+              <div class="warp">
+                <div class="textbutton textbutton--feature">
+                  Get me repayment
+                </div>
+
+                <span class="arrowButton arrowButton--feature">
+                  <img src="./img/Arrow 1.svg" class="" alt="" />
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="globalSectioner"></div>
+
+    <!-- grey background -->
+    <div class="globalSectioner globalbase newSection">
+      <div class="globalwrapper">
+        <!-- newest in toyota -->
+        <div class="globalSectioner">
+          <div class="mainTitle alignTextCenter">See what’s new</div>
+          <div class="subText smallMarginTop alignTextCenter">
+            We're here for tomorrow, as well as today.
+          </div>
+        </div>
+        <div class="globalSectioner">
+          <div class="globalbase">
+            <div class="newCard warp">
+              <div class="newTextsWrapper">
+                <div class="subTitle whiteFont">LandCruiser Prado</div>
+
+                <div class="subText cardFeatureMargin whiteFont">
+                  Where roads end, journeys begin
+                </div>
+
+                <a
+                  href=""
+                  class="button button--new button--fullwhite cardFeatureMargin"
+                >
+                  <div class="warp">
+                    <div class="textbutton textbutton--feature">Dive in</div>
+
+                    <span class="arrowButton arrowButton--new">
+                      <img src="./img/Arrow 1.svg" class="" alt="" />
+                    </span>
+                  </div>
+                </a>
+              </div>
+              <img class="newImg" src="./img/01_desktop_v2.png" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <div class="explorerSectioner"></div>
+
+        <!-- explore more section -->
+        <div class="subTitle moreTextMargin">Explore more from Toyota</div>
+        <div class="globalbase">
+          <div class="exploreCard">
+            <div class="exploreTexts">
+              <div class="subTitle whiteFont">
+                Advance your drive with Connected Services
+              </div>
+
+              <div class="subText cardFeatureMargin whiteFont">
+                The future of smart vehicles is here with a suite of
+                technologies designed to simplify your everyday life.
+              </div>
+
+              <a href="" class="explorerButton button button--white">
+                <dev class="warp">
+                  <div class="textbutton">Tell me more</div>
+
+                  <span class="arrowButton">
+                    <img src="./img/Arrow 1.svg" class="" alt="" />
+                  </span>
+                </dev>
+              </a>
+            </div>
+
+            <img class="exploreImg" src="./img/01_desktop.webp" alt="" />
+          </div>
+        </div>
+
+        <!-- the three sub-exploring section -->
+        <div class="globalSectioner globalbase">
+          <div class="exploreSubcard exploreSubcardMargin">
+            <img
+              class="exploreSubImg"
+              src="./img/04_bz4x-desktop-01-v2.webp"
+              alt=""
+            />
+
+            <div class="exploreSubcardTextWrapper">
+              <div class="expstitle subTitle">Electrified vehicles</div>
+              <div class="subText smallMarginTop">
+                Discover the innovation driving us toward a better tomorrow.
+              </div>
+              <a class="moreinfolink expArrow" href="">
+                <div class="moreinfoText">Tell me more</div>
+                <span class="infoarrow">
+                  <img src="./img/Arrow 1.svg" class="" alt="" />
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="exploreSubcard exploreSubcardMargin">
+            <img class="exploreSubImg" src="./img/02_desktop.webp" alt="" />
+
+            <div class="exploreSubcardTextWrapper">
+              <div class="expstitle subTitle">Current offers</div>
+              <div class="subText smallMarginTop">
+                Browse Toyota deals and offers designed to give you more.
+              </div>
+              <a class="moreinfolink expArrow" href="">
+                <div class="moreinfoText">View offers</div>
+                <span class="infoarrow">
+                  <img src="./img/Arrow 1.svg" class="" alt="" />
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="exploreSubcard">
+            <img class="exploreSubImg" src="./img/03_desktop.webp" alt="" />
+
+            <div class="exploreSubcardTextWrapper">
+              <div class="expstitle subTitle">KINTO</div>
+              <div class="subText smallMarginTop">
+                Unlock the freedom to move with KINTO car sharing, rental and
+                subscription.
+              </div>
+              <a class="moreinfolink expArrow" href="">
+                <div class="moreinfoText">Tell me more</div>
+                <span class="infoarrow">
+                  <img src="./img/Arrow 1.svg" class="" alt="" />
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- the urgent notice -->
+        <div class="globalSectioner globalbase">
+          <div class="noticeWindow flex alignCenter" id="noticeWindow">
+            <svg
+              class=""
+              color="white"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-labelledby="svg-title"
+              role="img"
+              style="margin-left: 3rem"
+            >
+              <title id="svg-title">warningsign</title>
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M11.1055 3.02508L2.48056 20.275C2.14811 20.9399 2.63161 21.7222 3.37499 21.7222L20.6249 21.7222C21.3682 21.7222 21.8517 20.9399 21.5193 20.275L12.8944 3.02508C12.5258 2.28803 11.474 2.28803 11.1055 3.02508ZM1.58614 19.8277L10.2111 2.57786C10.9481 1.10377 13.0517 1.10377 13.7888 2.57787L22.4137 19.8277C23.0786 21.1575 22.1116 22.7222 20.6249 22.7222L3.37499 22.7222C1.88823 22.7222 0.921235 21.1575 1.58614 19.8277ZM11.4999 15.5046L11.4999 8.00016L12.4999 8.00016L12.4999 15.5046L11.4999 15.5046ZM12.9014 18.389C12.9014 17.8952 12.4985 17.4948 12.0014 17.4948C11.5044 17.4948 11.1014 17.8952 11.1014 18.389L11.1014 18.4005C11.1014 18.8944 11.5044 19.2948 12.0014 19.2948C12.4985 19.2948 12.9014 18.8944 12.9014 18.4005L12.9014 18.389Z"
+                fill="currentColor"
+              ></path>
+            </svg>
+
+            <div class="urgentText">
+              URGENT RECALL: Toyota Australia has issued a series of recalls
+              involving a number of vehicle models as part of the global Takata
+              airbag recall campaign.
+            </div>
+
+            <a class="learnMore" href="">Learn more</a>
+
+            <svg
+              class="IconBase_noPointerEvents__e0e5z"
+              color="white"
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-labelledby="svg-title-2"
+              role="img"
+              style="cursor: pointer; margin-left: auto; margin-right: 2rem"
+            >
+              <title id="svg-title-2">close</title>
+              <path
+                d="M13.5 2.5L2.50001 13.5M2.50001 2.49999L8.00005 7.99989L13.5 13.5"
+                stroke="currentColor"
+                stroke-width="0.8"
+              ></path>
+            </svg>
+          </div>
+        </div>
+
+        <div class="explorerSectioner"></div>
+      </div>
+    </div>
+
+    <div
+      class="owafImg globalbase"
+      style="background-image: url(./img/owaf-desktop-1920x1080.webp)"
+    >
+      <img class="owafSvg" src="./img/owaf.svg" alt="" />
+    </div>
+
+    <div class="footerSection">
+      <div class="globalbase">
+        <div class="globalwrapper flex">
+          <div class="flexhalf">
+            <div class="marginFooter"></div>
+
+            <hr />
+            <div class="marginFooter"></div>
+
+            <div class="footerText">
+              Toyota Australia acknowledges the Traditional Owners and
+              Custodians of lands throughout Australia. We pay our respects to
+              Elders past and present, and the continuation of cultural,
+              spiritual and educational practices of Aboriginal and Torres
+              Strait Islander peoples.
+            </div>
+          </div>
+
+          <div class="flexhalf">
+            <div class="marginFooter"></div>
+            <hr />
+
+            <div class="marginFooter"></div>
+
+            <div class="flex footerCategories">
+              <div class="flexhalf">
+                <div class="footerCategory">Models</div>
+                <a class="linkfooter" href="">All vehicles</a>
+                <a class="linkfooter" href="">Hatch & sedans</a>
+                <a class="linkfooter" href="">SUVs & 4WDs</a>
+                <a class="linkfooter" href="">Utes & vans</a>
+                <a class="linkfooter" href="">GR & performance</a>
+              </div>
+
+              <div class="flexhalf">
+                <div class="footerCategory">Shop</div>
+                <a class="linkfooter" href="">New vehicles</a>
+                <a class="linkfooter" href="">Used vehicles</a>
+                <a class="linkfooter" href="">Accessories</a>
+                <a class="linkfooter" href="">Offers</a>
+                <a class="linkfooter" href="">Find a Dealer</a>
+              </div>
+
+              <div class="flexhalf">
+                <div class="footerCategory">Service</div>
+                <a class="linkfooter" href="">Finance</a>
+                <a class="linkfooter" href="">Insurance</a>
+                <a class="linkfooter" href="">Book a service</a>
+                <a class="linkfooter" href="">Accident repairs</a>
+                <a class="linkfooter" href="">KINTO rentals</a>
+              </div>
+            </div>
+
+            <div class="flex footerCategories">
+              <div class="flexhalf">
+                <div class="footerCategory">Owners</div>
+                <a class="linkfooter" href="">Owner's hub</a>
+                <a class="linkfooter" href="">Manage my finance</a>
+                <a class="linkfooter" href="">Manuals</a>
+                <a class="linkfooter" href="">Log in to myFleet</a>
+                <a class="linkfooter" href="">Log in to Toyota Halo</a>
+              </div>
+
+              <div class="flexhalf">
+                <div class="footerCategory">Explore</div>
+                <a class="linkfooter" href="">GAZOO Racing</a>
+                <a class="linkfooter" href="">Mobility</a>
+                <a class="linkfooter" href="">Sustainability</a>
+                <a class="linkfooter" href="">Latest news</a>
+                <a class="linkfooter" href="">Careers</a>
+              </div>
+
+              <div class="flexhalf">
+                <div class="footerCategory">Support</div>
+                <a class="linkfooter" href="">Help & support</a>
+                <a class="linkfooter" href="">Contact us</a>
+                <a class="linkfooter" href="">Recalls</a>
+                <a class="linkfooter" href="">FAQs</a>
+                <a class="linkfooter" href="">Business support</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footerSection">
+      <div class="globalbase">
+        <div class="globalwrapper flex">
+          <div class="flexhalf">
+            <a class="linkfooter linkfooter--smaller" href="">Glossary</a>
+
+            <div class="verticalLine"></div>
+
+            <a class="linkfooter linkfooter--smaller" href="">Privacy policy</a>
+
+            <div class="verticalLine"></div>
+
+            <a class="linkfooter linkfooter--smaller" href=""
+              >Whistleblower protection policies</a
+            >
+
+            <div class="verticalLine"></div>
+
+            <a class="linkfooter linkfooter--smaller" href=""
+              >Conditions of use</a
+            >
+
+            <div class="verticalLine"></div>
+
+            <a class="linkfooter linkfooter--smaller" href="">Complaints</a>
+
+            <div class="verticalLine"></div>
+
+            <a class="linkfooter linkfooter--smaller" href=""
+              >Leather accented</a
+            >
+          </div>
+          <div class="flexhalf flex">
+            <div class="copyright">
+              Copyright 2025 Toyota Australia. All Rights Reserved.
+            </div>
+
+
+            <div class="iconsContainer ">
+
+            <svg
+              class="IconBase_noPointerEvents__e0e5z"
+              color="white"
+              width="30"
+              height="30"
+              viewBox="0 0 48 48"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-labelledby="svg-title"
+              role="img"
+            >
+              <title id="svg-title">facebook-fill</title>
+              <path
+                d="M20.1528 28.5502H25.1463V43H7.48611C6.32018 43 5.375 42.0548 5.375 40.8889V7.11111C5.375 5.94518 6.32018 5 7.48611 5H41.2639C42.4298 5 43.375 5.94518 43.375 7.11111V40.8889C43.375 42.0548 42.4298 43 41.2639 43H31.1155V28.5502H36.0946L36.8408 22.9184H31.1155V19.3269C31.1155 17.6918 31.589 16.5878 33.9853 16.5878H37.0417V11.5569C35.5637 11.4032 34.0714 11.3333 32.5791 11.3333C28.1596 11.3333 25.1463 13.9466 25.1463 18.7679V22.9184H20.1528V28.5502Z"
+                fill="currentColor"
+              ></path>
+            </svg>
+
+            <svg
+              class="IconBase_noPointerEvents__e0e5z"
+              color="white"
+              width="30"
+              height="30"
+              viewBox="0 0 48 48"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-labelledby="svg-title"
+              role="img"
+            >
+              <title id="svg-title">twitter-fill</title>
+              <path
+                d="M27.3814 20.6339L27.0299 21.0425L27.3351 21.4868L41.6358 42.3H32.2624L22.333 27.8496L21.8182 27.1005L21.2254 27.7896L8.74235 42.3H7.30884L20.8304 26.5833L21.182 26.1746L20.8767 25.7303L7.11351 5.7H16.4869L25.878 19.3675L26.3928 20.1167L26.9856 19.4276L38.7953 5.7H40.2287L34.3025 12.5887L27.3814 20.6339Z"
+                fill="currentColor"
+                stroke="currentColor"
+                stroke-width="1.4"
+              ></path>
+            </svg>
+
+            <svg
+              class="IconBase_noPointerEvents__e0e5z"
+              color="white"
+              width="30"
+              height="30"
+              viewBox="0 0 48 48"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-labelledby="svg-title"
+              role="img"
+            >
+              <title id="svg-title">youtube-fill</title>
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M19.6292 30.0974L19.6271 16.6175L32.0562 23.3809L19.6292 30.0974ZM46.9147 14.2803C46.9147 14.2803 46.4651 10.9743 45.086 9.51842C43.3368 7.60757 41.3762 7.59813 40.477 7.48625C34.0401 7.00098 24.3845 7.00098 24.3845 7.00098H24.3645C24.3645 7.00098 14.709 7.00098 8.27191 7.48625C7.37273 7.59813 5.4128 7.60757 3.663 9.51842C2.28381 10.9743 1.83501 14.2803 1.83501 14.2803C1.83501 14.2803 1.375 18.1627 1.375 22.045V25.6847C1.375 29.567 1.83501 33.4494 1.83501 33.4494C1.83501 33.4494 2.28381 36.7554 3.663 38.2113C5.4128 40.1221 7.71129 40.0617 8.73503 40.262C12.415 40.63 24.3745 40.7439 24.3745 40.7439C24.3745 40.7439 34.0401 40.7288 40.477 40.2434C41.3762 40.1316 43.3368 40.1221 45.086 38.2113C46.4651 36.7554 46.9147 33.4494 46.9147 33.4494C46.9147 33.4494 47.374 29.567 47.374 25.6847V22.045C47.374 18.1627 46.9147 14.2803 46.9147 14.2803Z"
+                fill="currentColor"
+              ></path>
+            </svg>
+
+            <svg
+              class="IconBase_noPointerEvents__e0e5z"
+              color="white"
+              width="30"
+              height="30"
+              viewBox="0 0 48 48"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-labelledby="svg-title"
+              role="img"
+            >
+              <title id="svg-title">instagram-fill</title>
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M16.1291 4.12036C18.2622 4.02302 18.9433 4 24.375 4C29.8067 4 30.4878 4.02302 32.6209 4.12036C34.7498 4.21745 36.2036 4.55557 37.4758 5.04993C38.7909 5.56105 39.9063 6.24491 41.0182 7.35677C42.13 8.46871 42.8139 9.58406 43.325 10.8992C43.8194 12.1714 44.1575 13.6253 44.2546 15.754C44.352 17.8872 44.375 18.5683 44.375 24C44.375 29.4317 44.352 30.1128 44.2546 32.246C44.1575 34.3747 43.8194 35.8286 43.325 37.1008C42.8139 38.4159 42.13 39.5313 41.0182 40.6432C39.9063 41.7551 38.7909 42.4389 37.4758 42.9501C36.2036 43.4444 34.7498 43.7826 32.6209 43.8796C30.4878 43.977 29.8067 44 24.375 44C18.9433 44 18.2622 43.977 16.1291 43.8796C14.0002 43.7826 12.5465 43.4444 11.2742 42.9501C9.95905 42.4389 8.8437 41.7551 7.73185 40.6432C6.61999 39.5313 5.93612 38.4159 5.42501 37.1008C4.93057 35.8286 4.59253 34.3747 4.49536 32.246C4.39802 30.1128 4.375 29.4317 4.375 24C4.375 18.5683 4.39802 17.8872 4.49536 15.754C4.59253 13.6253 4.93057 12.1714 5.42501 10.8992C5.93612 9.58406 6.61999 8.46871 7.73185 7.35677C8.8437 6.24491 9.95905 5.56105 11.2742 5.04993C12.5465 4.55557 14.0002 4.21745 16.1291 4.12036ZM32.9671 15.4022C34.0122 16.4472 35.7065 16.4472 36.7515 15.4022L36.7745 15.3792C37.8196 14.3341 37.8196 12.6398 36.7745 11.5948C35.7295 10.5498 34.0352 10.5498 32.9902 11.5948L32.9671 11.6178C31.9221 12.6629 31.9221 14.3572 32.9671 15.4022ZM24.375 18C21.0613 18 18.375 20.6863 18.375 24.0001C18.375 27.3137 21.0613 30 24.375 30C27.6887 30 30.375 27.3137 30.375 24.0001C30.375 20.6863 27.6887 18 24.375 18ZM14.375 24.0001C14.375 18.4771 18.8522 14 24.375 14C29.8978 14 34.375 18.4771 34.375 24.0001C34.375 29.5229 29.8978 34 24.375 34C18.8522 34 14.375 29.5229 14.375 24.0001Z"
+                fill="currentColor"
+              ></path>
+            </svg>
+
+            </div>
+
+          </div>
+        </div>
+        
+      </div>
+
+    </div>
+
+    
+    <div class="footerSection">space    </div>
+
+
+
+    <script src="./javascript/tabs.js"></script>
+    <script src="./javascript/urgent.js"></script>
+  </body>
+</html>

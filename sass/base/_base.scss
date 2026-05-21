@@ -1,0 +1,54 @@
+@use 'mixins' as *;
+
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: inherit;
+}
+
+
+
+html {
+   
+  font-size: 62.5%;
+
+    @include respond(tab-land) { //width < 1200?
+        font-size: 56.25%; //1rem = 9px, 9/16 = 56.25%
+    }
+    @include respond(tab-port) { //width < 900?
+            font-size: 50%; //1 rem = 8x, 8/16 = 50%
+    }
+    @include respond(phone) {
+        font-size: 30%; //1 rem = 8x, 8/16 = 50% >> since this turned out to be the same as the tab-port we can remove it
+    }
+    @include respond(big-desktop) {
+        font-size: 75%; //1rem = 12px, 12/16 = 75%
+    }
+
+}
+
+
+body{    
+  overflow-x: hidden;
+  font-family: "Noto Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300 ;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+
+     @include respond(tab-port) { //width < 900?
+    padding: 0rem;
+}
+}
+
+
+a{
+  text-decoration: none;
+}
+
+hr{
+     border-color: rgba(245, 245, 245, 0.541);
+}

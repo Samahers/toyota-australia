@@ -1,0 +1,45 @@
+.warp {
+  display: grid;
+
+  & > * {
+    grid-column: 1;
+    grid-row: 1;
+  }
+}
+
+.alignCenter{
+  align-items: center;  
+
+}
+
+.alignTextCenter{
+  text-align: center;
+
+}
+
+.globalbase{
+  display: flex;
+  justify-content: center;
+}
+
+.globalwrapper{
+  width: 71%;
+}
+
+.globalSectioner{
+  margin-top: 8rem;
+
+}
+
+.smallMarginTop{
+  margin-top: 1.5rem;
+}
+
+.cardFeatureMargin{
+  margin-top: 3.5rem;
+}
+
+.flex {
+  display: flex;
+}
+

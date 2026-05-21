@@ -1,0 +1,174 @@
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 16rem;
+  height: 4rem;
+  border-radius: 10rem;
+
+  transition: all 1s;
+
+  &--feature{
+      width: 21rem;
+
+  }
+
+  &--new{
+      width: 12rem;
+
+  }
+
+  &:hover {
+    
+
+    &::after {
+      opacity: 0;
+    }
+
+    .textbutton {
+      transform: translateX(-1rem);
+      transition: all 0.3s;
+    }
+
+
+
+    .arrowButton {
+      opacity: 1;
+      transform: translateX(8rem);
+      transition: all 0.3s;
+    }
+
+    .arrowButton--new {
+      transform: translateX(5rem);
+    }
+
+    .arrowButton--feature {
+      transform: translateX(12rem);
+    }
+  }
+
+
+
+  &--white{
+  border: 2px solid rgb(238, 238, 238);
+
+    &:hover{
+    background-color: rgb(238, 238, 238);
+    color: black;
+    }
+  }
+
+
+  &--black{
+  border: 2px solid rgb(0, 0, 0);
+  color: black;
+
+    &:hover{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    }
+  }
+
+  &--fullwhite{
+    color: black;
+    background-color: white;
+
+    border: 2px solid rgb(238, 238, 238);
+
+    &:hover{
+      color: black;
+
+    }
+
+  }
+
+
+}
+
+
+.textbutton--feature{
+  font-size: 1.3rem;
+  font-weight: 400;
+}
+
+.arrowButton {
+  opacity:0;
+  transform: translateX(7rem);
+}
+
+.arrowButton--new {
+  transform: translateX(4rem);
+}
+
+.arrowButton--feature{
+  transform: translateX(10rem);
+}
+
+//----------------------------------
+
+.mouse {
+    justify-self: center;
+    position: relative;
+    bottom: -50rem;
+    right: -3rem;
+  width: 100px;
+}
+.mouse-icon {
+  width: 25px;
+  height: 45px;
+  border: 1px solid white;
+  border-radius: 15px;
+  cursor: pointer;
+  position: relative;
+  text-align: center;
+}
+.mouse-wheel {
+  height: 6px;
+  margin: 2px auto 0;
+  display: block;
+  width: 3px;
+  background-color: white;
+  border-radius: 50%;
+  -webkit-animation: 1.6s ease infinite wheel-up-down;
+  -moz-animation: 1.6s ease infinite wheel-up-down;
+  animation: 1.6s ease infinite wheel-up-down;
+}
+@-webkit-keyframes wheel-up-down {
+  0% {
+    margin-top: 2px;
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    margin-top: 20px;
+    opacity: 0;
+  }
+}
+@-moz-keyframes wheel-up-down {
+  0% {
+    margin-top: 2px;
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    margin-top: 20px;
+    opacity: 0;
+  }
+}
+@keyframes wheel-up-down {
+  0% {
+    margin-top: 2px;
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    margin-top: 20px;
+    opacity: 0;
+  }
+}

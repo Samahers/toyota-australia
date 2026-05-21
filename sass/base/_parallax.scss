@@ -1,0 +1,79 @@
+.welcomeText {
+  font-weight: 550;
+  font-size: 6rem;
+  letter-spacing: 1px;
+  color: rgb(34, 34, 34);
+}
+
+.welcomeSubText {
+  font-size: 2.5rem;
+  font-weight: 300;
+  margin-top: 3rem;
+  color: rgb(34, 34, 34);
+}
+
+.startParallax {
+  justify-items: center;
+  background-color: rgb(255, 255, 255);
+  height: 23em;
+  position: relative;
+  bottom: -5rem;
+}
+
+.bz4xPic {
+  background-image: url("img/bz4x-desktop-16-9-v2.webp");
+  min-height: 1000px;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.textOnPicWrapper {
+  //  position:fixed;
+  //  top: 35%;
+  //  left: 50%;
+  //  transform: translate(-50%, -50%);
+
+  // position: sticky;
+
+  position: relative;
+  bottom: -20rem;
+}
+
+.onPicText {
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: rgb(255, 255, 255);
+  justify-self: center;
+  margin-bottom: 3rem;
+}
+
+.OPTtitle {
+  font-size: 4.5rem;
+  font-weight: 400;
+}
+
+.endParallax {
+  position: relative;
+  top: -40rem;
+  height: 10em;
+  justify-self: center;
+}
+
+.textOnPicWrapper > div,a {
+  animation: fade-in linear;
+  animation-timeline: scroll();
+  animation-range-start: 0px;
+  animation-range-end: 400px;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    bottom: 30rem;
+  }
+  to {
+    opacity: 1;
+    bottom: 20rem;
+  }
+}
